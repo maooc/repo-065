@@ -1,0 +1,10 @@
+.git/
+*.pyc
+*.pyo
+__pycache__/
+db.sqlite3
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
